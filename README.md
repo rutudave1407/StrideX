@@ -1,0 +1,2 @@
+# StrideX
+Step Tracker App
